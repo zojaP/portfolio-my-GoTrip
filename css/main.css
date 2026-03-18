@@ -235,6 +235,7 @@ body {
 /* Distinations */
 
 .distinations {
+    overflow-x: hidden;
     margin-top: 96px;
 }
 
